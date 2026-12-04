@@ -2062,3 +2062,7 @@ arabi-lang/
 
 المشروع مرخص تحت [رخصة MIT](LICENSE) — استخدمه وتعلم منه وطوّره بحرية.
 </div>
+
+---
+
+Part of the [CTO-DRS](https://cto-drs.com/arabi-lang/) apps: https://cto-drs.com/arabi-lang/ · جزء من تطبيقات [CTO-DRS](https://cto-drs.com/arabi-lang/)
